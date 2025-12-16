@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Angular\\Angular \u002B DotNet0.6\\UserApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B0053C8A-8CB0-4F97-9C66-60A5B56AF858}|UserApp.csproj|d:\\angular\\angular \u002B dotnet0.6\\userapp\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0053C8A-8CB0-4F97-9C66-60A5B56AF858}|UserApp.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0053C8A-8CB0-4F97-9C66-60A5B56AF858}|UserApp.csproj|d:\\angular\\angular \u002B dotnet0.6\\userapp\\utillityservice\\iemailservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0053C8A-8CB0-4F97-9C66-60A5B56AF858}|UserApp.csproj|solutionrelative:utillityservice\\iemailservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0053C8A-8CB0-4F97-9C66-60A5B56AF858}|UserApp.csproj|d:\\angular\\angular \u002B dotnet0.6\\userapp\\utillityservice\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0053C8A-8CB0-4F97-9C66-60A5B56AF858}|UserApp.csproj|solutionrelative:utillityservice\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0053C8A-8CB0-4F97-9C66-60A5B56AF858}|UserApp.csproj|d:\\angular\\angular \u002B dotnet0.6\\userapp\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0053C8A-8CB0-4F97-9C66-60A5B56AF858}|UserApp.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B0053C8A-8CB0-4F97-9C66-60A5B56AF858}|UserApp.csproj|d:\\angular\\angular \u002B dotnet0.6\\userapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B0053C8A-8CB0-4F97-9C66-60A5B56AF858}|UserApp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\Angular\\Angular \u002B DotNet0.6\\UserApp\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "D:\\Angular\\Angular \u002B DotNet0.6\\UserApp\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAQwCsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T00:28:10.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IEmailServices.cs",
+              "DocumentMoniker": "D:\\Angular\\Angular \u002B DotNet0.6\\UserApp\\UtillityService\\IEmailServices.cs",
+              "RelativeDocumentMoniker": "UtillityService\\IEmailServices.cs",
+              "ToolTip": "D:\\Angular\\Angular \u002B DotNet0.6\\UserApp\\UtillityService\\IEmailServices.cs",
+              "RelativeToolTip": "UtillityService\\IEmailServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T00:27:59.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "D:\\Angular\\Angular \u002B DotNet0.6\\UserApp\\UtillityService\\EmailService.cs",
+              "RelativeDocumentMoniker": "UtillityService\\EmailService.cs",
+              "ToolTip": "D:\\Angular\\Angular \u002B DotNet0.6\\UserApp\\UtillityService\\EmailService.cs",
+              "RelativeToolTip": "UtillityService\\EmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T00:27:43.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Angular\\Angular \u002B DotNet0.6\\UserApp\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "D:\\Angular\\Angular \u002B DotNet0.6\\UserApp\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T00:27:39.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Angular\\Angular \u002B DotNet0.6\\UserApp\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Angular\\Angular \u002B DotNet0.6\\UserApp\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T20:36:21.055Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
